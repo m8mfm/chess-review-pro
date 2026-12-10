@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Chess Review Pro",
+    "slug": "chess-review-pro",
+    "version": "2.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1F1E1C",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/316b610d-1bd6-438c-a6d0-ab8fa68ebcf4",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "eas": {
+        "projectId": "316b610d-1bd6-438c-a6d0-ab8fa68ebcf4"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.ghost.chessreviewpro",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1F1E1C"
+      },
+      "permissions": [
+        "INTERNET"
+      ],
+      "intentFilters": [
+        {
+          "action": "SEND",
+          "category": ["DEFAULT"],
+          "data": [
+            { "mimeType": "text/plain" },
+            { "mimeType": "application/x-chess-pgn" },
+            { "mimeType": "application/vnd.chess-pgn" }
+          ]
+        },
+        {
+          "action": "VIEW",
+          "category": ["DEFAULT", "BROWSABLE"],
+          "data": [
+            { "mimeType": "application/x-chess-pgn" },
+            { "mimeType": "application/vnd.chess-pgn" }
+          ]
+        }
+      ]
+    }
+  }
+}
