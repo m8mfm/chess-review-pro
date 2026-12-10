@@ -13,7 +13,10 @@
     "updates": {
       "url": "https://u.expo.dev/316b610d-1bd6-438c-a6d0-ab8fa68ebcf4",
       "checkAutomatically": "ON_LOAD",
-      "fallbackToCacheTimeout": 0
+      "fallbackToCacheTimeout": 0,
+      "requestHeaders": {
+        "expo-channel-name": "preview"
+      }
     },
     "extra": {
       "eas": {
@@ -39,25 +42,7 @@
       "permissions": [
         "INTERNET"
       ],
-      "intentFilters": [
-        {
-          "action": "SEND",
-          "category": ["DEFAULT"],
-          "data": [
-            { "mimeType": "text/plain" },
-            { "mimeType": "application/x-chess-pgn" },
-            { "mimeType": "application/vnd.chess-pgn" }
-          ]
-        },
-        {
-          "action": "VIEW",
-          "category": ["DEFAULT", "BROWSABLE"],
-          "data": [
-            { "mimeType": "application/x-chess-pgn" },
-            { "mimeType": "application/vnd.chess-pgn" }
-          ]
-        }
-      ]
+      "versionCode": 2
     }
   }
 }
